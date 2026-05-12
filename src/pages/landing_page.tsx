@@ -46,13 +46,6 @@ const LandingPage: React.FC = () => {
     }
   }, [isInView]);
 
-  const row1 = [
-    "/image/Brio_winner.JPG", "/image/Hero_01.JPG", "/image/Hrv_winner.JPG", "/image/Vespa_winner.JPG"
-  ];
-  const row2 = [
-    "/image/winner_01.JPG", "/image/winner_02.JPG", "/image/winner_03.JPG", "/image/winner_04.JPG"
-  ];
-
   return (
     <div className="w-full bg-black">
       
