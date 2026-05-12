@@ -128,13 +128,10 @@ const LandingPage: React.FC = () => {
           
           {/* Section Header */}
           <div className="mb-24 text-center md:text-left">
-            <span className="text-orange-500 font-black tracking-[0.4em] uppercase text-[10px] block mb-4">
-              Why Join Us
-            </span>
-            <h2 className="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter">
-            DOMINASI PASAR BERSAMA BROMEN
+            <h2 className="text-4xl md:text-5xl font-black text-white">
+            DOMINASI PASAR
             <br></br>
-            <span className="text-2xl text-gray-500">EKOSISTEM BISNIS MASA DEPAN</span>
+            <span className="text-xl font-light text-gray-500">Bromen sudah terbukti di berbagai marketplace</span>
             </h2>
           </div>
 
@@ -172,68 +169,60 @@ const LandingPage: React.FC = () => {
         </div>
       </section>
 
-      <section className="min-h-screen md:h-screen w-full bg-gradient-to-b from-black to-[#001D4A] text-white flex items-center justify-center overflow-hidden px-6 lg:px-24 py-20 md:py-0">
-  
-  <div className="max-w-[1300px] w-full flex flex-col justify-center">
-    
-    {/* Header */}
-    <div className="mb-8 md:mb-12 shrink-0">
-      <span className="text-orange-500 font-black tracking-[0.4em] uppercase text-[10px] block mb-3">
-        Bromen Awards 2025
-      </span>
-      <h2 className="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter leading-tight">
-        Pemenang Periode <br className="hidden md:block" /> Sebelumnya
-      </h2>
-      <p className="text-xl md:text-2xl text-gray-500 font-black uppercase tracking-tight mt-1">
-        Pencapaian Mitra Terbaik
-      </p>
-    </div>
-
-    {/* GRID LOGIC
-        Mobile: Vertical Stack
-        Desktop: Fixed Aspect Ratio (keeps the boxes perfectly shaped)
-    */}
-    <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:aspect-[16/8] lg:aspect-[16/7]">
-      
-      {/* 1. Main Winner (Honda HRV) */}
-      <motion.div 
-        className="md:col-span-2 md:row-span-2 relative aspect-[4/5] md:aspect-auto rounded-[2rem] overflow-hidden border border-white/10 group"
-      >
-        <img src="/image/Hrv_winner.JPG" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="HRV" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 md:p-10 flex flex-col justify-end">
-          <span className="bg-orange-600 text-white text-[9px] md:text-[10px] font-black px-4 py-1.5 rounded-full w-fit mb-3 tracking-widest uppercase">GRAND PRIZE</span>
-          <h4 className="text-2xl md:text-3xl font-black text-white uppercase tracking-tighter">HONDA HRV RS WINNER</h4>
-          <p className="text-gray-400 text-xs md:text-sm max-w-sm">Reward prestisius bagi Distributor Utama wilayah Jawa Timur.</p>
+  {/* Section Last Winner*/}
+  <section className="w-full bg-gradient-to-b from-black to-[#001D4A] text-white overflow-hidden">
+      {/* Container restricted to 720px max-height on desktop */}
+      <div className="max-w-[1400px] mx-auto min-h-screen md:h-[720px] px-6 lg:px-20 flex flex-col md:flex-row items-center gap-10 py-16 md:py-0">
+        
+        {/* 1. LEFT SIDE: Header & Content (40% width) */}
+        <div className="w-full md:w-[40%] flex flex-col justify-center text-left">
+          <motion.div 
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            className="mb-6"
+          >
+            <h2 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter leading-[0.95]">
+              Daftar sekarang
+            </h2>
+            <p className="text-lg md:text-xl text-gray-500 font-bold uppercase tracking-tight mt-4">
+              Dan dapatkan komisi dari 10 % hingga 15%
+            </p>
+          </motion.div>
+          
+          {/* Optional: Simple stats or CTA to fill the left space */}
+          <div className="flex gap-8 mt-4 border-t border-white/10 pt-6">
+          {/* First Stat */}
+          <div className="flex flex-col items-center md:items-start border-l-2 border-orange-600/30 pl-6">
+          <p className="text-gray-400 font-bold uppercase text-[10px] md:text-xs tracking-widest mb-1">Komisi hingga</p>
+          <div className="flex items-baseline gap-1">
+            <h2 className="text-7xl lg:text-8xl font-black tracking-tighter">{partners}</h2>
+            <span className="text-3xl font-black text-orange-600">%</span>
+          </div>
         </div>
-      </motion.div>
-
-      {/* 2. Top Middle (Brio) */}
-      <div className="md:col-span-1 md:row-span-1 relative aspect-video md:aspect-auto rounded-[1.5rem] overflow-hidden border border-white/10">
-        <img src="/image/Brio_winner.JPG" className="absolute inset-0 w-full h-full object-cover" alt="Brio" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
-          <p className="text-gray-400 text-[10px] font-bold tracking-[0.3em] uppercase">HONDA BRIO</p>
+          </div>
         </div>
+
+        {/* 2. RIGHT SIDE: Main Visual (60% width) */}
+        <div className="w-full md:w-[60%] h-full py-10 md:py-20">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            className="relative w-full h-[400px] md:h-full rounded-[2.5rem] overflow-hidden border border-white/10 shadow-2xl shadow-black/50"
+          >
+            {/* Main Image Replacement */}
+            <img 
+              src="/image/winner-01.jpg" 
+              className="w-full h-full object-cover" 
+              alt="Main Winner" 
+            />
+            
+            {/* Subtle overlay to keep it sleek */}
+            <div className="absolute inset-0 bg-gradient-to-tr from-black/40 via-transparent to-transparent" />
+          </motion.div>
+        </div>
+
       </div>
-
-      {/* 3. Top Right (Vespa) */}
-      <div className="md:col-span-1 md:row-span-1 relative aspect-video md:aspect-auto rounded-[1.5rem] overflow-hidden border border-white/10">
-        <img src="/image/Vespa_winner.JPG" className="absolute inset-0 w-full h-full object-cover" alt="Vespa" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
-          <p className="text-gray-400 text-[10px] font-bold tracking-[0.3em] uppercase">Vespa Primavera</p>
-        </div>
-      </div>
-
-      {/* 4. Bottom Wide (Fazzio) */}
-      <div className="md:col-span-2 md:row-span-1 relative aspect-video md:aspect-auto rounded-[1.5rem] overflow-hidden border border-white/10">
-        <img src="/image/Hero_01.JPG" className="absolute inset-0 w-full h-full object-cover" alt="Fazzio" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
-          <p className="text-gray-400 text-[10px] font-bold tracking-[0.3em] uppercase">YAMAHA FAZZIO SQUAD</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
+    </section>
 
     {/* --- SECTION 04: STATISTICS --- */}
 <section 
@@ -251,19 +240,11 @@ const LandingPage: React.FC = () => {
         </span>
         <h3 className="text-3xl lg:text-4xl font-black uppercase tracking-tighter leading-tight">
           Kualitas dan kepercayaan pelanggan <br /> 
-          <span className="text-gray-500 text-xl lg:text-2xl font-bold">menjadikan bromen dengan potensi komisi terbaik</span>
         </h3>
+        <span className="text-gray-500 text-sm lg:text-2xl font-light">Menjadikan bromen pilihan utama cowok indonesia</span>
       </div>
 
       <div className="flex flex-col gap-8">
-        {/* First Stat */}
-        <div className="flex flex-col items-center md:items-start border-l-2 border-orange-600/30 pl-6">
-          <p className="text-gray-400 font-bold uppercase text-[10px] md:text-xs tracking-widest mb-1">Komisi hingga</p>
-          <div className="flex items-baseline gap-1">
-            <h2 className="text-7xl lg:text-8xl font-black tracking-tighter">{partners}</h2>
-            <span className="text-3xl font-black text-orange-600">%</span>
-          </div>
-        </div>
 
         {/* Second Stat */}
         <div className="flex flex-col items-center md:items-start border-l-2 border-orange-600/30 pl-6">
@@ -301,127 +282,85 @@ const LandingPage: React.FC = () => {
   </div>
 </section>
 
-{/* Section 05 */}
-    <section className="h-screen w-full bg-[#000000] flex flex-col justify-center overflow-hidden border-t border-white/5">
-      
-      {/* Section Header */}
-      <div className="px-6 lg:px-24 mb-16 max-w-[1300px] mx-auto w-full">
-        <span className="text-orange-500 font-black tracking-[0.4em] uppercase text-[10px] block mb-4">
-          Winner in Frame
-        </span>
-        <h2 className="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter">
-          Ratusan partner kami <br /> <span className="text-gray-500">sudah membuktikan.</span>
-        </h2>
-      </div>
-
-      {/* Row 1: Moving Left */}
-      <div className="flex gap-4 mb-4 overflow-hidden select-none">
-        <motion.div 
-          animate={{ x: [0, -1000] }}
-          transition={{ repeat: Infinity, duration: 30, ease: "linear" }}
-          className="flex gap-4 min-w-full"
-        >
-          {[...row1, ...row1].map((img, i) => (
-            <div key={i} className="w-[300px] md:w-[450px] aspect-video shrink-0 rounded-3xl overflow-hidden border border-white/10">
-              <img src={img} className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Gallery" />
-            </div>
-          ))}
-        </motion.div>
-      </div>
-
-      {/* Row 2: Moving Right */}
-      <div className="flex gap-4 overflow-hidden select-none">
-        <motion.div 
-          animate={{ x: [-1000, 0] }}
-          transition={{ repeat: Infinity, duration: 25, ease: "linear" }}
-          className="flex gap-4 min-w-full"
-        >
-          {[...row2, ...row2].map((img, i) => (
-            <div key={i} className="w-[300px] md:w-[450px] aspect-video shrink-0 rounded-3xl overflow-hidden border border-white/10">
-              <img src={img} className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Gallery" />
-            </div>
-          ))}
-        </motion.div>
-      </div>
-    </section>
-
-    {/* --- SECTION 6: FINAL CTA --- */}
-    <section id="join" className="h-screen w-full bg-gradient-to-t from-[#001D4A] to-[#000000] flex items-center justify-center overflow-hidden px-6">
-        
-        <div className="max-w-[1000px] w-full text-center relative">
-          
-
-          <motion.div
+{/* --- SECTION 6: FINAL CTA --- */}
+<section id="join" className="h-screen w-full bg-gradient-to-t from-[#001D4A] to-[#000000] flex items-center justify-center overflow-hidden px-6">
+    <div className="max-w-[1000px] w-full text-center relative">
+        <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="flex flex-col items-center space-y-10"
-          >
+            className="flex flex-col items-center space-y-8"
+        >
             {/* Header */}
             <div className="space-y-4">
-              <span className="text-orange-500 font-black tracking-[0.5em] uppercase text-xs">
-                Siap membuktikan keunggulan program kami
-              </span>
-              <div className="flex flex-col items-center text-center w-full">
-                {/* Text Headline */}
-                <h2 className="text-5xl sm:text-7xl lg:text-[100px] font-black text-white uppercase tracking-tighter leading-none">
-                    MULAI SUKSESMU <br />
-                    <span className="text-gray-400">DENGAN</span>
-                </h2>
+                <span className="text-orange-500 font-black tracking-[0.5em] uppercase text-xs">
+                    Siap membuktikan keunggulan program kami
+                </span>
+                <div className="flex flex-col items-center text-center w-full">
+                    <h2 className="text-5xl sm:text-7xl lg:text-[100px] font-black text-white uppercase tracking-tighter leading-none">
+                        MULAI SUKSESMU <br />
+                        <span className="text-gray-400">DENGAN</span>
+                    </h2>
 
-                {/* Logo Container - Forced Center */}
-                <div className="relative w-full max-w-[280px] sm:max-w-[350px] md:max-w-[420px] mt-4 flex justify-center items-center mx-auto">
-                    <img 
-                    src="/image/LOGO PUTIH.png" 
-                    alt="Bromen" 
-                    className="w-full h-auto object-contain block" 
-                    />
-                </div>
+                    <div className="relative w-full max-w-[280px] sm:max-w-[350px] md:max-w-[420px] mt-4 flex justify-center items-center mx-auto">
+                        <img 
+                            src="/image/LOGO PUTIH.png" 
+                            alt="Bromen" 
+                            className="w-full h-auto object-contain block" 
+                        />
+                    </div>
                 </div>
             </div>
 
             {/* Description */}
             <p className="text-gray-400 text-lg md:text-xl font-light max-w-xl mx-auto leading-relaxed">
-              Segera kontak tim kami dan daftarkan dirimu.
+                Segera kontak tim kami dan daftarkan dirimu melalui jalur pilihan di bawah ini.
             </p>
 
-            {/* --- THE BRIGHT NEON CTA BUTTON --- */}
-            <motion.div 
+            {/* --- CTA BUTTONS CONTAINER --- */}
+            <div className="flex flex-col items-center space-y-6 pt-4 w-full">
+                
+                {/* 1. PRIMARY CTA (NEON ORANGE) */}
+                <motion.div 
                     whileHover={{ scale: 1.05, y: -5 }}
                     whileTap={{ scale: 0.98 }}
-                    className="relative group pt-6"
+                    className="relative group w-full max-w-sm md:max-w-md"
                 >
-                    {/* The Core Neon Glow Layer (Blur) */}
-                    <div className="absolute inset-1 bg-orange-600 rounded-full blur-[20px] opacity-70 group-hover:blur-[30px] group-hover:opacity-90 transition duration-1000 group-hover:duration-200"></div>
-                    
-                    {/* Secondary "Outer Spark" Glow Layer */}
-                    <div className="absolute -inset-1.5 bg-orange-600 rounded-full blur-[40px] opacity-20 group-hover:opacity-60 transition duration-1000 group-hover:duration-300"></div>
-
-                    {/* The Actual Button (On top of the glows) */}
+                    <div className="absolute inset-1 bg-orange-600 rounded-full blur-[20px] opacity-70 group-hover:blur-[30px] group-hover:opacity-90 transition duration-1000"></div>
                     <a 
-                    href="https://wa.me/6285198996001?text=Halo%20Bromen!%20Saya%20siap%20bergabung%20menjadi%20reseller."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="relative bg-orange-600 text-white font-black px-12 md:px-20 py-5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.3em] flex items-center gap-3 transition-all active:scale-95 group shadow-2xl overflow-hidden"
+                        href="https://api.whatsapp.com/message/BK6XRLVIDM2IA1"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="relative bg-orange-600 text-white font-black w-full py-5 rounded-full text-[11px] md:text-xs uppercase tracking-[0.3em] flex items-center justify-center gap-3 transition-all group overflow-hidden"
                     >
-                    {/* Subtle text glow effect on hover */}
-                    <span className="relative group-hover:text-black transition-colors duration-300">
-                        Gabung Reseller Sekarang
-                    </span>
-                    {/* Icon with brighter glow */}
-                    <svg className="w-5 h-5 transition-transform group-hover:translate-x-1 group-hover:text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
-                    
-                    {/* Optional: Add a light "shimmer" effect on hover */}
-                    <div className="absolute inset-0 w-full h-full bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+                        <span className="relative group-hover:text-black transition-colors duration-300">
+                            Gabung Affiliates Sekarang
+                        </span>
+                        <svg className="w-5 h-5 transition-transform group-hover:translate-x-1 group-hover:text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </a>
                 </motion.div>
-          </motion.div>
 
-        </div>
-      </section>
+                {/* 2. SECONDARY CTA (GLASS/OUTLINE) */}
+                <motion.div 
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.98 }}
+                    className="w-full max-w-sm md:max-w-md"
+                >
+                    <a 
+                        href="/reseller-info"
+                        className="flex items-center justify-center w-full py-5 rounded-full border border-white/20 bg-white/5 backdrop-blur-sm text-white font-black text-[11px] md:text-xs uppercase tracking-[0.3em] transition-all hover:bg-white hover:text-black"
+                    >
+                        Daftar dengan Isi Form Reseller
+                    </a>
+                </motion.div>
+
+            </div>
+        </motion.div>
+    </div>
+</section>
 
     </div>
   );
