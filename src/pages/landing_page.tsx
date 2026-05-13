@@ -12,16 +12,16 @@ const LandingPage: React.FC = () => {
       },
       {
         id: 2,
+        image: "/image/features_03.png", // The Shopee screenshot
+        title: "SHOPEE SUPER BRAND",
+        desc: "Mencatatkan volume penjualan fantastis di Shopee setiap bulannya. Menjadi mitra Bromen berarti Anda menjual produk yang sudah dicari oleh jutaan pria."
+      },
+      {
+        id: 3,
         image: "/image/features_02.png", // The Lazada screenshot
         title: "LAZADA BEST SELLER",
         desc: "Terbukti sebagai produk pilihan utama di Lazada dengan rating 4.9/5. Kepercayaan konsumen yang tinggi meminimalisir hambatan saat Anda menawarkan produk."
       },
-      {
-        id: 3,
-        image: "/image/features_03.png", // The Shopee screenshot
-        title: "SHOPEE SUPER BRAND",
-        desc: "Mencatatkan volume penjualan fantastis di Shopee setiap bulannya. Menjadi mitra Bromen berarti Anda menjual produk yang sudah dicari oleh jutaan pria."
-      }
   ];
 
   const ref = useRef(null);
@@ -343,7 +343,7 @@ const LandingPage: React.FC = () => {
                     className="w-full max-w-sm md:max-w-md"
                 >
                     <a 
-                        href="/reseller-info"
+                        href="https://forms.gle/nRkMME68ghRNTJHS8"
                         className="flex items-center justify-center w-full py-5 rounded-full border border-white/20 bg-white/5 backdrop-blur-sm text-white font-black text-[11px] md:text-xs uppercase tracking-[0.3em] transition-all hover:bg-white hover:text-black"
                     >
                         Daftar dengan Isi Form Reseller
